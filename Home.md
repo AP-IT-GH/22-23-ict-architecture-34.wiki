@@ -5,8 +5,6 @@ Welkom bij ons verslag voor het vak ICT-architectuur. Hierin bevindt zich een ov
 ACME corp heeft een Proof of Concept (PoC) module laten ontwikkelen voor het hosten van afbeeldingen en videomateriaal. Gebruikers kunnen afbeeldingen en video’s uploaden, bestaande items bekijken en items verwijderen. De module os ontwikkeld als monolitische webapplicatie, met een front-end voor het uploaden van afbeeldingen. <br /> <br /> ACME heeft plannen om deze module te gebruiken in haar websites en applicaties. We spreken over een twintig-tal websites en applicaties. In totaal spreken we over een databank van 2 miljoen afbeeldingen van ongeveer 5MB per stuk (volledige resolutie) en 100.000 video’s van ongeveer 500 MB per stuk (niet gecomprimeerd). Er worden ongeveer duizend afbeeldingen en 100 video’s per dag toegevoegd. Er worden naar schatting 1 miljoen afbeeldingen opgevraagd, veelal dezelfde afbeeldingen. Deze afbeeldingen worden gecomprimeerd opgevraagd, dit komt gemddeld op 500kB per stuk. Verder worden er ongeveer 10.000 video’s afgespeeld. Ook hier worden ze gecodeerd opgevraagd zodat de bestandsgrootte ongeveer een tiende is van het origineel. Opladen en downloaden/afspelen gebeurt voornamelijk tijdens de bedrijfsuren, van 9u tot 17u. <br /> <br />
 De IT directeur is bang dat de applicatie in productie onder belastingen kan falen en wil er zeker van zijn dat ze klaar is voor de productie werklast.
 # Vereisten
-
-# Verwachtingen
 + Kost efficient
 + Schaalbaar:
   + Toevoegen nieuwe content
@@ -20,3 +18,10 @@ De IT directeur is bang dat de applicatie in productie onder belastingen kan fal
 + High availability (compute, storage, database moeten highly available opgezet worden)
 + AWS moet als cloudpartner gebruikt worden
 + Testplan voor performance testing
+
+# Verwachtingen
++ Documentatie: blueprint + ontwerp
++ Github repository
++ Voortgangsverslagen
++ Werkende demo
++ Presentatie
