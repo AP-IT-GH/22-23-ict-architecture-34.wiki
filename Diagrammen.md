@@ -20,7 +20,7 @@ Id | Name | Size_kb | Mimetype | Compressed
 1 | image.jpg | 5000 | image/jpeg | false
 2 | image.jpg | 1250 | image/jpeg | true
 3 | video.mp4 | 500.000 | video/mpeg-4 | false
-4 | video.mp4 | 250.000 | video/mkv | true
+4 | video.mkv | 250.000 | video/mpeg-4 | true
 
 # Netwerk schema
 
