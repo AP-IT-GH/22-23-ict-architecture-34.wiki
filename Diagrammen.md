@@ -24,4 +24,8 @@ Id | Name | Size_kb | Mimetype | Compressed
 
 # Netwerk schema
 
+### Schema
+
+![image](https://user-images.githubusercontent.com/124567789/227530016-0792628c-9b30-497e-8353-0563ab0a32ee.png)
+
 # Architectuur schema
