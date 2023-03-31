@@ -2,7 +2,7 @@
 
 ### Schema
 
-![image](https://user-images.githubusercontent.com/124567789/227517816-e654086c-2ff5-4bcb-8793-32124eb94151.png)
+
 
 ### Tabel: File <br  /> 
 Deze tabel representeert een bestand dat opgeslagen kan worden in een computersysteem. Het bevat informatie over het bestand, zoals de naam, grootte, type en compressie status.
@@ -26,6 +26,5 @@ Id | Name | Size_kb | Mimetype | Compressed
 
 ### Schema
 
-![image](https://user-images.githubusercontent.com/124567789/227530016-0792628c-9b30-497e-8353-0563ab0a32ee.png)
 
 # Architectuur schema
