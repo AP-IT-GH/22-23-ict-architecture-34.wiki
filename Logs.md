@@ -1,4 +1,3 @@
 ## Changes made on 3-4-2023
-This pull request contains a .gitignore, Dockerfile for the app container, minor changes to the app code and changes to the docker-compose.yml file for including the app in the container orchestration. Do note that the variables of postgres and the S3 bucket (.env) are excluded from the project.
-
+Deze pull request bevat een .gitignore, Dockerfile voor de app-container, kleine wijzigingen aan de app-code en wijzigingen aan het docker-compose.yml-bestand voor het opnemen van de app in de container-orchestratie. Let op dat de variabelen van postgres en de S3-bucket (.env) uitgesloten zijn van het project.
 
