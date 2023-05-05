@@ -1,3 +1,4 @@
 ## Changes made on 3-4-2023
 Deze pull request bevat een .gitignore, Dockerfile voor de app-container, kleine wijzigingen aan de app-code en wijzigingen aan het docker-compose.yml-bestand voor het opnemen van de app in de container-orchestratie. Let op dat de variabelen van postgres en de S3-bucket (.env) uitgesloten zijn van het project.
-
+## Changes made on 5-5-2023
+We hebben de app up-to-date gebracht door de resizer code toe te voegen. Deze hebben we van de casus repository. We kunnen de applicatie runnen en deze werkt ook zoals het hoort tot nu toe.
