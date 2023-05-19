@@ -11,7 +11,6 @@ img-resize update: original file lezen van bucket A opslaan als resized in bucke
 auto-send-to-sqs: automatisatie resizing (adhv lambda-functie)<br>
 (uitgebreider noteren)
 ## Changes made on 18-5-2023
-Als ge tijd hebt review deze pull request, ik heb normaal gezien het volgende gefixt:
-domainname (DNS)
-SSL-certifcaat (HTTPS)
+domainname (DNS)<br>
+SSL-certifcaat (HTTPS)<br>
 Cognito authenticatie  met google OAuth 2.0
