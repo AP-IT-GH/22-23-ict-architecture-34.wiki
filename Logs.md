@@ -10,3 +10,8 @@ port app veranderd: 3000 -> 80 <br>
 img-resize update: original file lezen van bucket A opslaan als resized in bucket B (adhv lambda-functie)<br>
 auto-send-to-sqs: automatisatie resizing (adhv lambda-functie)<br>
 (uitgebreider noteren)
+## Changes made on 18-5-2023
+Als ge tijd hebt review deze pull request, ik heb normaal gezien het volgende gefixt:
+domainname (DNS)
+SSL-certifcaat (HTTPS)
+Cognito authenticatie  met google OAuth 2.0
