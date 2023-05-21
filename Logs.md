@@ -13,4 +13,8 @@ auto-send-to-sqs: automatisatie resizing (adhv lambda-functie)<br>
 ## Changes made on 18-5-2023
 domainname (DNS)<br>
 SSL-certifcaat (HTTPS)<br>
-Cognito authenticatie  met google OAuth 2.0
+Cognito authenticatie met google OAuth 2.0
+## Changes made on 19-5-2023
+RDS (PostgresQL)<br>
+## Changes made on 20-5-2023
+Authentication <br>
